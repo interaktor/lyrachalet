@@ -14,8 +14,8 @@
            </div>
            <div class="nav">
                <ul>
-                   <li><RouterLink to="/lyrachalet/home" active-class="link-active">Home</RouterLink></li>
-                   <li><RouterLink to="/lyrachalet/blog" active-class="link-active">Blog</RouterLink></li>
+                   <li><RouterLink to="/home" active-class="link-active">Home</RouterLink></li>
+                   <li><RouterLink to="/blog" active-class="link-active">Blog</RouterLink></li>
                    <li><RouterLink to="#" >Music</RouterLink></li>
                    <li><RouterLink to="#" >Book</RouterLink></li>
                    <li><RouterLink to="#" >Dev</RouterLink></li>

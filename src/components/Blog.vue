@@ -1,7 +1,7 @@
 <template>
      <div class="area">
 <div class="area-col">
-    <router-link to="D11042026">
+    <router-link to="/D11042026">
         <div class="daily">
             <img src="../assets/blog-img/(•ᴥ•).jpeg" alt="">
             <p>flattened by the weight of life...</p>

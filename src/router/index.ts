@@ -11,22 +11,31 @@ import D11042026 from "@/daily/D11042026.vue";
 let router = createRouter({
     history: createWebHashHistory(), //路由器的工作模式
     routes: [ //一个一个的路由规则
+        // 注意：路由 path 里不要再写仓库名。
+        // base: '/lyrachalet/' 已经由 vite 处理了「部署子路径」这件事；
+        // hash 模式下仓库名出现在 # 之前（由 base 决定），# 之后才是路由 path。
+        // 所以最终地址是 https://interaktor.github.io/lyrachalet/#/home
         {
-            path: '/lyrachalet',
-            redirect: '/lyrachalet/home'
+            path: '/',
+            redirect: '/home'
         },
         {
-            path: '/lyrachalet/home',
+            path: '/home',
             component: Home
         },
         {
             //这里要写2个东西
-            path: '/lyrachalet/blog', //路径
+            path: '/blog', //路径
             component: Blog//路径文件的名称
         },
         {
-            path: '/lyrachalet/D11042026',
+            path: '/D11042026',
             component: D11042026
+        },
+        {
+            // 兜底：任何不匹配的 hash 都回到 home，避免白屏
+            path: '/:pathMatch(.*)*',
+            redirect: '/home'
         }
 
     ]
