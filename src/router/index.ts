@@ -1,5 +1,5 @@
 //1.创建路由
-import { createRouter, createWebHistory } from "vue-router";
+import { createRouter, createWebHashHistory } from "vue-router";
 
 //3.引入要程现的组件
 import Blog from "@/components/Blog.vue";
@@ -9,7 +9,7 @@ import D11042026 from "@/daily/D11042026.vue";
 //2.创建路由器 ( routers是管理路由的，一个项目有一个 routers就可以了)
 //里面要传入一个配置对象
 let router = createRouter({
-    history: createWebHistory(), //路由器的工作模式
+    history: createWebHashHistory(), //路由器的工作模式
     routes: [ //一个一个的路由规则
         {
             path: '/lyrachalet',
